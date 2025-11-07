@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pendaftaran Kelas Hafalan Al-Quran - Masjid Banatu Ha'il</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #1a5e1a, #2d8b2d);
+            color: white;
+            padding: 30px 0;
+            text-align: center;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        
+        .content {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+        
+        .info-section {
+            flex: 1;
+            min-width: 300px;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+        
+        .form-section {
+            flex: 2;
+            min-width: 300px;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+        
+        h2 {
+            color: #1a5e1a;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #eaeaea;
+        }
+        
+        .info-item {
+            margin-bottom: 20px;
+        }
+        
+        .info-item h3 {
+            color: #2d8b2d;
+            margin-bottom: 5px;
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #444;
+        }
+        
+        input, select, textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 1rem;
+            transition: border 0.3s;
+        }
+        
+        input:focus, select:focus, textarea:focus {
+            border-color: #2d8b2d;
+            outline: none;
+        }
+        
+        .radio-group {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        
+        .radio-option {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        
+        .radio-option input {
+            width: auto;
+        }
+        
+        button {
+            background: #2d8b2d;
+            color: white;
+            border: none;
+            padding: 14px 25px;
+            font-size: 1.1rem;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background 0.3s;
+            width: 100%;
+            font-weight: 600;
+        }
+        
+        button:hover {
+            background: #1a5e1a;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px;
+            color: #666;
+            border-top: 1px solid #eaeaea;
+        }
+        
+        /* Message Styles */
+        .success-message {
+            display: none;
+            background: #e8f5e9;
+            border-left: 4px solid #2d8b2d;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 5px;
+        }
+
+        .error-message {
+            display: none;
+            background: #ffebee;
+            border-left: 4px solid #d32f2f;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+            color: #d32f2f;
+            font-weight: 500;
+        }
+        
+        @media (max-width: 768px) {
+            .content {
+                flex-direction: column;
+            }
+            
+            header h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Pendaftaran Kelas Hafalan Al-Quran</h1>
+            <p>Masjid Banatu Ha'il - Membangun Generasi Qur'ani</p>
+        </header>
+        
+        <div class="content">
+            <section class="info-section">
+                <h2>Informasi Kelas</h2>
+                
+                <div class="info-item">
+                    <h3>Waktu Belajar</h3>
+                    <p>Senin - Rabu : Ba'da Sholat Maghrib - Isya'</p>
+                    <p>Kamis - Jum'at : Ba'da Sholat Subuh - 06.00 WIB</p>
+                </div>
+                
+                <div class="info-item">
+                    <h3>Tingkatan Kelas</h3>
+                    <p>• Pemula (Juz 30)</p>
+                    <p>• Menengah (Juz 1-10)</p>
+                    <p>• Muroja'ah (30 Juz)</p>
+                </div>
+                
+                <div class="info-item">
+                    <h3>Fasilitas</h3>
+                    <p>✓ Pengajar Berpengalaman</p>
+                    <p>✓ Materi Terstruktur</p>
+                    <p>✓ Buku catatan hafalan</p>
+                    <p>✓ Sertifikat Penyelesaian</p>
+                    <p>✓ Lingkungan Belajar Nyaman</p>
+                </div>
+                
+                <div class="info-item">
+                    <h3>Kontak</h3>
+                    <p>📞 0813-3135-3404</p>
+                    <p>📍 Jl. Toko Rejeki, Masjid Banatu Ha'il</p>
+                </div>
+            </section>
+            
+            <section class="form-section">
+                <h2>Formulir Pendaftaran</h2>
+                
+                <!-- Error Message Area -->
+                <div id="errorMessage" class="error-message">
+                    <!-- Error text will be placed here by JavaScript -->
+                </div>
+
+                <form id="registrationForm">
+                    <div class="form-group">
+                        <label for="fullName">Nama Lengkap</label>
+                        <input type="text" id="fullName" name="fullName" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="birthDate">Tanggal Lahir</label>
+                        <input type="date" id="birthDate" name="birthDate" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="gender">Jenis Kelamin</label>
+                        <div class="radio-group">
+                            <div class="radio-option">
+                                <input type="radio" id="male" name="gender" value="Laki-laki" required>
+                                <label for="male">Laki-laki</label>
+                            </div>
+                            <div class="radio-option">
+                                <input type="radio" id="female" name="gender" value="Perempuan" required>
+                                <label for="female">Perempuan</label>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">Nomor Telepon/WhatsApp</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    
+                    
+                    <div class="form-group">
+                        <label for="address">Alamat Lengkap</label>
+                        <textarea id="address" name="address" rows="3" required></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="education">Pendidikan Terakhir</label>
+                        <select id="education" name="education" required>
+                            <option value="">-- Pilih Pendidikan --</option>
+                            <option value="SD">SD</option>
+                            <option value="SMP">SMP</option>
+                            <option value="SMA">SMA</option>
+                            <option value="D3">D3</option>
+                            <option value="S1">S1</option>
+                            <option value="S2">S2</option>
+                            <option value="Lainnya">Lainnya</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="level">Tingkatan Kelas yang Dipilih</label>
+                        <select id="level" name="level" required>
+                            <option value="">-- Pilih Tingkatan --</option>
+                            <option value="Pemula">Pemula (Juz 30)</option>
+                            <option value="Menengah">Menengah (Juz 1-10)</option>
+                            <!-- Updated value for Muroja'ah to be clearer in database -->
+                            <option value="Muroja'ah">Muroja'ah (30 Juz)</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="experience">Pengalaman Menghafal Al-Quran Sebelumnya</label>
+                        <textarea id="experience" name="experience" rows="3" placeholder="Ceritakan pengalaman menghafal Al-Quran sebelumnya (jika ada)"></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="motivation">Motivasi Mengikuti Kelas Hafalan</label>
+                        <textarea id="motivation" name="motivation" rows="3" required></textarea>
+                    </div>
+                    
+                    <button type="submit">Daftar Sekarang</button>
+                </form>
+                
+                <div id="successMessage" class="success-message">
+                    <h3>Pendaftaran Berhasil!</h3>
+                    <p>Terima kasih telah mendaftar di Kelas Hafalan Al-Quran Masjid Banatu Ha'il. Data Anda telah tersimpan. Kami akan segera menghubungi Anda untuk informasi lebih lanjut.</p>
+                    <p id="userIdDisplay" style="margin-top: 10px; font-size: 0.8rem; color: #444;"></p>
+                </div>
+            </section>
+        </div>
+        
+        <footer>
+            <p>&copy; 2025-2026 Masjid Banatu Ha'il. Semua Hak Dilindungi.</p>
+        </footer>
+    </div>
+
+    <script type="module">
+        // 1. IMPORT SUPABASE SDK
+        import { createClient } from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.44.2/+esm';
+
+        // 2. KONFIGURASI SUPABASE (HARAP GANTI DENGAN KUNCI ANDA)
+        // Dapatkan nilai ini dari Project Settings -> API di dashboard Supabase Anda.
+        const supabaseUrl = 'https://zlfagnsexefdumjazaen.supabase.co'; 
+        const supabaseAnonKey = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InpsZmFnbnNleGVmZHVtamF6YWVuIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjI0ODk0NjMsImV4cCI6MjA3ODA2NTQ2M30.SiCQIo4_kQ8_topcYTrGoDQdHR6Um0ISau_S-yxGEhU';
+
+        let supabase = null;
+
+        /**
+         * Fungsi untuk menampilkan kesalahan kepada pengguna (menggantikan alert())
+         * @param {string} message Pesan kesalahan yang akan ditampilkan.
+         */
+        function displayError(message) {
+            const errorDiv = document.getElementById('errorMessage');
+            if (errorDiv) {
+                errorDiv.textContent = message;
+                errorDiv.style.display = 'block';
+                // Sembunyikan setelah 7 detik
+                setTimeout(() => errorDiv.style.display = 'none', 7000); 
+            }
+        }
+
+        /**
+         * Menginisialisasi Supabase client.
+         */
+        function initializeSupabase() {
+            try {
+                if (supabaseUrl.includes('[GANTI_DENGAN_URL_SUPABASE_ANDA]')) {
+                    displayError("ERROR: Harap ganti placeholder URL dan Kunci Anon Supabase di dalam script.");
+                    return null;
+                }
+                
+                // Menggunakan createClient dari Supabase SDK
+                supabase = createClient(supabaseUrl, supabaseAnonKey);
+                console.log("Supabase client initialized.");
+                return supabase;
+            } catch (error) {
+                console.error("Supabase initialization failed:", error);
+                displayError("Gagal memuat sistem database Supabase.");
+                return null;
+            }
+        }
+
+        // Siapkan penangan pengiriman formulir saat jendela dimuat
+        window.onload = function() {
+            // Inisialisasi Supabase saat jendela dimuat
+            supabase = initializeSupabase();
+
+            document.getElementById('registrationForm').addEventListener('submit', async function(e) {
+                e.preventDefault();
+                
+                // Sembunyikan pesan sukses/error di awal
+                document.getElementById('successMessage').style.display = 'none';
+                document.getElementById('errorMessage').style.display = 'none';
+
+                if (!supabase) {
+                    displayError("Koneksi Supabase belum siap atau gagal. Cek konfigurasi kunci.");
+                    return;
+                }
+
+                const form = e.target;
+                const formData = new FormData(form);
+                const registrationData = {};
+
+                // Konversi FormData ke objek biasa
+                formData.forEach((value, key) => {
+                    registrationData[key] = value;
+                });
+
+                // Tambahkan metadata yang diperlukan
+                registrationData.registrationDate = new Date().toISOString();
+                
+                // Tampilkan indikator loading
+                const submitButton = form.querySelector('button[type="submit"]');
+                const originalButtonText = submitButton.textContent;
+                submitButton.textContent = "Sedang Mendaftar...";
+                submitButton.disabled = true;
+
+                try {
+                    // 3. MENYIMPAN DATA KE SUPABASE
+                    // Ganti 'quran_registrations' dengan nama tabel Anda di Supabase (sesuai SQL)
+                    const { data, error } = await supabase
+                        .from('quran_registrations') 
+                        .insert([registrationData])
+                        .select(); // Mengembalikan data yang dimasukkan, termasuk ID
+
+                    if (error) {
+                        throw new Error(error.message);
+                    }
+
+                    console.log("Document successfully written to Supabase:", data);
+                    
+                    // Gunakan ID pertama yang dikembalikan oleh Supabase sebagai referensi
+                    // Supabase ID biasanya bertipe BigInt
+                    const docRefId = data && data.length > 0 ? data[0].id : 'N/A';
+
+                    // Tampilkan pesan sukses dan reset formulir
+                    document.getElementById('userIdDisplay').textContent = `ID Referensi Pendaftaran: ${docRefId}`;
+                    document.getElementById('successMessage').style.display = 'block';
+                    form.reset();
+                    
+                    // Gulir ke pesan sukses
+                    document.getElementById('successMessage').scrollIntoView({ behavior: 'smooth' });
+
+                } catch (error) {
+                    console.error("Error adding document to Supabase:", error);
+                    displayError(`Pendaftaran gagal disimpan: ${error.message}. Pastikan Tabel dan RLS sudah dikonfigurasi.`);
+                } finally {
+                    // Reset status tombol
+                    submitButton.textContent = originalButtonText;
+                    submitButton.disabled = false;
+                }
+            });
+        };
+    </script>
+</body>
+</html>
+
